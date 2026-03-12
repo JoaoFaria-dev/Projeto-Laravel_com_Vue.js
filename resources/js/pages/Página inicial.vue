@@ -5,10 +5,6 @@ import { ref, watch } from 'vue';
 import { route } from 'ziggy-js';
 import Pagination from './Components/Pagination.vue';
 
-
-//IMPLEMENTAR O BOTÃO DE DELETAR!!!!
-
-
 const props = defineProps({
     users: Object,
     searchTerm: String,
